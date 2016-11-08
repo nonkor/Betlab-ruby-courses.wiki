@@ -7,7 +7,7 @@ These courses contain two kinds of activity: _on-line_ and _off-line_. _On-line_
 1. Create a branch from last `master` named _**username**_hometask**N**_, where _**username**_ is GitHub account name of the contributor, _**N**_ number of the related lesson.
 2. Do your work due to a home task requirements.
 3. Push it to the remote server and create Pull Request on it.
-4. When you are ready to ask about a review - assign PR to [me](https://github.com/nonkor). It doesn't necessary mean the task is completed, you may need to clarify some things without a request of the final approval.
-5. You can receive some comments from me on the PR. Please, take a look at them. If the PR is assigned to you - the ball is in your court again. So, apply suggestions in your code, push it and return PR to me (assign to me).
-6. When you are ready for final review, please [squash your commits into one](https://ariejan.net/2011/07/05/git-squash-your-latests-commits-into-one/) with a simple description _"Add hometask**N** from **username**"_ and force-push your branch before asking about a review.
+4. When you are ready to ask about a review - assign PR to [me](https://github.com/nonkor). It doesn't necessary mean the task is completed, you may need to clarify some things without a request for the final approval.
+5. You can receive some comments from me on the PR. Please, take a look at them. If the PR is assigned to you - the ball is in your court. So, apply suggestions, push latest changes and return PR to me (assign to me).
+6. When you feel your work is done, please [squash your commits into one](https://ariejan.net/2011/07/05/git-squash-your-latests-commits-into-one/) with a simple description _"Add hometask**N** from **username**"_ and force-push your branch before asking final review.
 7. If all conditions above are satisfied (name policy is respected, code is clear, commits are squashed and I am the last assignee of your PR), I will merge your task to the repo. Congrats, you can be proud of yourself!
