@@ -7,7 +7,7 @@ These courses contain two kinds of activity: _on-line_ and _off-line_. _On-line_
 1. Create a branch from last `master` named _**username**_hometask**N**_, where _**username**_ is contributor's GitHub account name, _**N**_ is a number of the related lesson (the same lettering is used for further agreements).
 2. Write a simple, easy reading code with respect to most popular [ruby style guide](https://github.com/bbatsov/ruby-style-guide).
 3. Every task should be placed in a single file like _lesson**N**/_**username_**_hometask.rb_.
-4. Do your work due to a home [task requirements](#tasks_per_lesson).
+4. Do your work due to a home [task requirements](#tasks-per-lesson).
 5. Push it to the remote server and create Pull Request on it.
 6. When you are ready to ask about a review - assign PR to [me](https://github.com/nonkor). It doesn't necessary mean the task is completed, you may need to clarify some things without a request for the final approval.
 7. You can receive some comments from me on the PR. Please, take a look at them. If the PR is assigned to you - the ball is in your court. So, apply suggestions, push latest changes and return PR to me (assign to me).
@@ -21,5 +21,3 @@ These courses contain two kinds of activity: _on-line_ and _off-line_. _On-line_
 - Task 4
 - Task 5
 - Task 6
-
-
