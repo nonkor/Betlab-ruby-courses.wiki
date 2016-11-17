@@ -16,9 +16,38 @@ These courses contain two kinds of activity: _on-line_ and _off-line_. _On-line_
 0. If all conditions above are satisfied (name policy is respected, code is clear, commits are squashed and I am the last assignee of your PR), I will merge your task to the repo. Congrats, you can be proud of yourself!
 
 ## Tasks per lesson
-- Task 1
-- Task 2
-- Task 3
-- Task 4
-- Task 5
-- Task 6
+
+### Task 1
+1. Describe `Foo` class which provide instance method `#my_instance`. The method should return either `:even` if the receiver is an even instance of the `Foo` class or :odd otherwise.
+2. Create one specific `Foo` instance which should return `:uniq` as a result of `#my_instance` method.
+
+### Task 2
+1. Describe `M` module contains two methods.
+2. When the module is included into a class:
+  - first method should become an instance method of the class, second one - a singleton method
+  - output in console result of action above: a list of added instance methods (should be one) and a list of added singleton methods (should be one too).
+3. Create class `Foo` and include `M` into it.
+
+_HINT: you can use submodules in the `M` module._
+
+### Task 3
+1. Develop you own enumerator method `:my_each` which would duplicate a logic of the system [:each](https://ruby-doc.org/core-2.3.1/Enumerator.html#method-i-each) method. This method **cannot use any other enumerator method inside**, but can manage cycles, for example.
+2. Place this method into `MyEach` module and include it for `Array` and `Hash` objects.
+
+### Task 4
+1. Developer `LazyHash` class which should be pretty much the same as regular `Hash` class, but has specific purpose to work with procs. So, it should:
+  - manage only symbol keys;
+  - have a method accessor for each value in the hash by key (see [OpenStruct](https://ruby-doc.org/stdlib-2.3.1/libdoc/ostruct/rdoc/OpenStruct.html) concept as example which interface do we need);
+  - if the accessor points to proc value it should execute it and return result;
+  - each such execution should re-associate the value given by result of the proc execution;
+  - deal with `#method_missing` to create these dynamic accessors. **Do not use** `#define_method` or `#define_singleton_method` for such purpouse: it's a tack for next lesson.
+2. Add `#lazy?` instance method for `LazyHash` which should provide information is related value a proc object or another kind of object.
+
+_NOTE: this task **has no reference** to similary named [lazy pattern](https://ruby-doc.org/core-2.3.1/Enumerator/Lazy.html)_
+
+### Task 5
+
+Do the same what is described in [task #4](task-5) with single difference: use `#define_method` or/and `#define_singleton_method` instead of `#method_missing`.
+
+### Task 6
+...in progress
