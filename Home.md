@@ -17,11 +17,11 @@ These courses contain two kinds of activity: _on-line_ and _off-line_. _On-line_
 
 ## Tasks per lesson
 
-### Task 1
+### Hometask 1
 1. Describe `Foo` class which provide instance method `#my_instance`. The method should return either `:even` if the receiver is an even instance of the `Foo` class or :odd otherwise.
 2. Create one specific `Foo` instance which should return `:uniq` as a result of `#my_instance` method.
 
-### Task 2
+### Hometask 2
 1. Describe `M` module contains two methods.
 2. When the module is included into a class:
   - first method should become an instance method of the class, second one - a singleton method
@@ -30,11 +30,11 @@ These courses contain two kinds of activity: _on-line_ and _off-line_. _On-line_
 
 _HINT: you can use submodules in the `M` module._
 
-### Task 3
+### Hometask 3
 1. Develop you own enumerator method `:my_each` which would duplicate a logic of the system [:each](https://ruby-doc.org/core-2.3.1/Enumerator.html#method-i-each) method. This method **cannot use any other enumerator method inside**, but can manage cycles, for example.
 2. Place this method into `MyEach` module and include it for `Array` and `Hash` objects.
 
-### Task 4
+### Hometask 4
 1. Developer `LazyHash` class which should be pretty much the same as regular `Hash` class, but has specific purpose to work with procs. So, it should:
   - manage only symbol keys;
   - have a method accessor for each value in the hash by key (see [OpenStruct](https://ruby-doc.org/stdlib-2.3.1/libdoc/ostruct/rdoc/OpenStruct.html) concept as example which interface do we need);
@@ -45,9 +45,9 @@ _HINT: you can use submodules in the `M` module._
 
 _NOTE: this task **has no reference** to similary named [lazy pattern](https://ruby-doc.org/core-2.3.1/Enumerator/Lazy.html)_
 
-### Task 5
+### Hometask 5
 
-Do the same what is described in [task #4](task-5) with single difference: use `#define_method` or/and `#define_singleton_method` instead of `#method_missing`.
+Do the same what is described in [task #4](hometask-5) with single difference: use `#define_method` or/and `#define_singleton_method` instead of `#method_missing`.
 
-### Task 6
+### Hometask 6
 ...in progress
