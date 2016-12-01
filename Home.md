@@ -88,7 +88,7 @@ Just after creation, an object should be serialized in a corresponding json file
 Every attribute should be allowed to be overridden. `Person` object should also provide method `#load!` to deserialize object (restore all attributes from a corresponding json file) and `#save!` to serialize it (update attributes in a corresponding json file).
 Example:
 ```ruby
-Fabrica.zarina.load
-Fabrica.zarina.age = 10
-Fabrica.zarina.save! # => update zarina_mikitenko.yml, her age should be stored as `10` in a result.
+Person.zarina.load
+Person.zarina.age = 10
+Person.zarina.save! # => update zarina_mikitenko.yml, her age should be stored as `10` in a result.
 ```
